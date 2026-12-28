@@ -5,21 +5,21 @@
 class Domainbadger < Formula
   desc "CLI tool for domain information lookup"
   homepage "https://github.com/emmanuelay/domainbadger"
-  version "0.4.0"
+  version "0.5.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/emmanuelay/domainbadger/releases/download/v0.4.0/domainbadger_0.4.0_darwin_amd64.tar.gz", using: CurlDownloadStrategy
-      sha256 "9aa707ad0bdda27512ca14c5b7a391e51dc7712f89df9bd6d8cb85e874497e8a"
+      url "https://github.com/emmanuelay/domainbadger/releases/download/v0.5.0/domainbadger_0.5.0_darwin_amd64.tar.gz", using: CurlDownloadStrategy
+      sha256 "2386c3890b35ef37f8cd5ebebfcb04e8c0a580d9c758b5c2c2341dd44e85c749"
 
       define_method(:install) do
         bin.install "domainbadger"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/emmanuelay/domainbadger/releases/download/v0.4.0/domainbadger_0.4.0_darwin_arm64.tar.gz", using: CurlDownloadStrategy
-      sha256 "0643d30fd41414d6210bab8bb9eebceeccef03a188a0fbbd858d596f0de63a32"
+      url "https://github.com/emmanuelay/domainbadger/releases/download/v0.5.0/domainbadger_0.5.0_darwin_arm64.tar.gz", using: CurlDownloadStrategy
+      sha256 "a36cc1aac94effda4598d93f4b8cf2f9f2869e832123285712aed1bc030679b1"
 
       define_method(:install) do
         bin.install "domainbadger"
@@ -29,15 +29,15 @@ class Domainbadger < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/emmanuelay/domainbadger/releases/download/v0.4.0/domainbadger_0.4.0_linux_amd64.tar.gz", using: CurlDownloadStrategy
-      sha256 "cf66ec8ced4bd0bda0c71988aa693db1f653f3bd1bccd34f501297d85dde87dd"
+      url "https://github.com/emmanuelay/domainbadger/releases/download/v0.5.0/domainbadger_0.5.0_linux_amd64.tar.gz", using: CurlDownloadStrategy
+      sha256 "63453239df42022ffe231ae8390790cededb3563ae1e77e01c63bbebb446c07c"
       define_method(:install) do
         bin.install "domainbadger"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/emmanuelay/domainbadger/releases/download/v0.4.0/domainbadger_0.4.0_linux_arm64.tar.gz", using: CurlDownloadStrategy
-      sha256 "0ad03f819bf1cf8c274a08736c7d25a30a0286884ae16db4a0ce9d94e6bfa7a4"
+      url "https://github.com/emmanuelay/domainbadger/releases/download/v0.5.0/domainbadger_0.5.0_linux_arm64.tar.gz", using: CurlDownloadStrategy
+      sha256 "d0658181607983353ef7de9e6479c958d3f54139a967d58354b4147f65491a09"
       define_method(:install) do
         bin.install "domainbadger"
       end
