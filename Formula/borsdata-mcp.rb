@@ -5,21 +5,21 @@
 class BorsdataMcp < Formula
   desc "MCP server for Börsdata API"
   homepage "https://github.com/emmanuelay/borsdata-mcp"
-  version "0.0.2"
+  version "0.1.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/emmanuelay/borsdata-mcp/releases/download/v0.0.2/borsdata-mcp_0.0.2_darwin_amd64.tar.gz", using: CurlDownloadStrategy
-      sha256 "a34813666903fa35eaa2b2225da4c30e67139def7520d3f7632d4e406928eab6"
+      url "https://github.com/emmanuelay/borsdata-mcp/releases/download/v0.1.0/borsdata-mcp_0.1.0_darwin_amd64.tar.gz", using: CurlDownloadStrategy
+      sha256 "dad3f63b3910ecd016883cf97c2a7fbc01c74637a4b66e592d75d7accd8efc08"
 
       define_method(:install) do
         bin.install "borsdata-mcp"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/emmanuelay/borsdata-mcp/releases/download/v0.0.2/borsdata-mcp_0.0.2_darwin_arm64.tar.gz", using: CurlDownloadStrategy
-      sha256 "675f41f84421ae164ac385165279e6c5f52c437acf2df6b2e4d47865061e6e8c"
+      url "https://github.com/emmanuelay/borsdata-mcp/releases/download/v0.1.0/borsdata-mcp_0.1.0_darwin_arm64.tar.gz", using: CurlDownloadStrategy
+      sha256 "0304d7ee688aa30f54792f01f063a7fe30c96a1e07aeab03b48a99488441b730"
 
       define_method(:install) do
         bin.install "borsdata-mcp"
@@ -29,15 +29,15 @@ class BorsdataMcp < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/emmanuelay/borsdata-mcp/releases/download/v0.0.2/borsdata-mcp_0.0.2_linux_amd64.tar.gz", using: CurlDownloadStrategy
-      sha256 "a66fedf9e26a2d0fc3ffac07d9def225dd9894289fdc110420c5a9760dead339"
+      url "https://github.com/emmanuelay/borsdata-mcp/releases/download/v0.1.0/borsdata-mcp_0.1.0_linux_amd64.tar.gz", using: CurlDownloadStrategy
+      sha256 "accc455246c46861a3419eab2b83880f867dfc19c817654cf8eff22c6cc83069"
       define_method(:install) do
         bin.install "borsdata-mcp"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/emmanuelay/borsdata-mcp/releases/download/v0.0.2/borsdata-mcp_0.0.2_linux_arm64.tar.gz", using: CurlDownloadStrategy
-      sha256 "4e1f765030eae469287ab96c10c52f3191ac4a637235f3ad00270450f07a331b"
+      url "https://github.com/emmanuelay/borsdata-mcp/releases/download/v0.1.0/borsdata-mcp_0.1.0_linux_arm64.tar.gz", using: CurlDownloadStrategy
+      sha256 "c39a59c5c610a49ae54239c98d5c0db880f2b369df73cdb6216b570acf8a4378"
       define_method(:install) do
         bin.install "borsdata-mcp"
       end
